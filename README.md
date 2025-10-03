@@ -11,7 +11,7 @@ This repository vendors vhacd using submodules. Be sure to pull them when clonin
 
 Fresh clone:
 ```
-git clone --recurse-submodules https://github.com/AlchemyViewer/3p-vhacd.git
+git clone --recurse-submodules https://github.com/secondlife/3p-vhacd.git
 ```
 
 Existing checkout:

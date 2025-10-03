@@ -1,0 +1,64 @@
+<?xml version="1.0" ?>
+<llsd>
+<map>
+    <key>configuration</key>
+    <string>RelWithDebInfo</string>
+    <key>package_description</key>
+    <map>
+      <key>canonical_repo</key>
+      <string>https://github.com/secondlife/3p-vhacd</string>
+      <key>copyright</key>
+      <string>Copyright (c) 2011, Khaled Mamou</string>
+      <key>description</key>
+      <string>Voxelized Hierarchical Approximate Convex Decomposition</string>
+      <key>license</key>
+      <string>BSD</string>
+      <key>license_file</key>
+      <string>LICENSES/vhacd.txt</string>
+      <key>name</key>
+      <string>vhacd</string>
+      <key>platforms</key>
+      <map>
+        <key>common</key>
+        <map>
+          <key>build_directory</key>
+          <string>stage</string>
+          <key>configurations</key>
+          <map>
+            <key>RelWithDebInfo</key>
+            <map>
+              <key>build</key>
+              <map>
+                <key>command</key>
+                <string>bash</string>
+                <key>options</key>
+                <array>
+                  <string>../build-cmd.sh</string>
+                </array>
+              </map>
+              <key>default</key>
+              <string>true</string>
+              <key>name</key>
+              <string>RelWithDebInfo</string>
+            </map>
+          </map>
+          <key>manifest</key>
+          <array>
+            <string>include/vhacd/*</string>
+            <string>LICENSES/vhacd.txt</string>
+          </array>
+        </map>
+      </map>
+      <key>source_directory</key>
+      <string>.</string>
+      <key>source_type</key>
+      <string>git</string>
+      <key>use_scm_version</key>
+      <boolean>true</boolean>
+    </map>
+    <key>type</key>
+    <string>autobuild</string>
+    <key>version</key>
+    <string>1.3</string>
+  </map>
+</llsd>
